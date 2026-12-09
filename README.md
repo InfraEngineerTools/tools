@@ -24,7 +24,7 @@ One problem, one tool. Every tool has a short video on our [YouTube channel](htt
 | 09 | Alignments in One Go | Joins centreline pieces and creates every alignment at once, reading the station texts. | Civil 3D | Coming soon |
 | 10 | Layout to Full Model | From one 2D drawing to alignments, surface, profile, assembly and corridor. | Civil 3D | Coming soon |
 | 13 | DWG to PDF | Converts the sheets of a drawing to PDF at any scale, without opening AutoCAD. | Windows program | Coming soon |
-| 14-16 | Hatch Tools | Hatch areas by layer (table + Excel), fixes hatches that show no area, finds hatches lying on each other. | AutoCAD and Civil 3D | Coming soon |
+| 14-16 | Hatch Tools | Hatch areas by layer (table + Excel), fixes hatches that show no area, finds hatches lying on each other. | AutoCAD and Civil 3D | [**Free download**](https://github.com/InfraEngineerTools/tools/releases/latest/download/IET-14-16-Hatch-Tools.zip) |
 
 A tool comes out here with its video. Follow the [YouTube channel](https://www.youtube.com/channel/UC-ia0yWmWQpb05f4HTEyB7A) so you don't miss it.
 
